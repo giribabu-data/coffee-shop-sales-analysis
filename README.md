@@ -2,7 +2,7 @@
 
 ### Project background and over view
 
-Brew Haven Coffee Shop is a fictional coffee retail business established in 2019, offering a variety of coffee products to customers across different locations. As the business expands, analyzing sales performance, product preferences, and customer purchasing patterns becomes essential for improving business operations and supporting strategic decision-making.
+**Brew Haven** Coffee Shop is a fictional coffee retail business established in **2019**, offering a variety of coffee products to customers across different locations. As the business expands, **analyzing sales performance, product preferences, and customer purchasing patterns** becomes essential for improving business operations and supporting strategic decision-making.
 Insights and recommendations are provided on following areas
 
 **Sales trend analysis:** Evolution of historical sales patterns both globally and by region focusing n revenue, order value and average order value.
@@ -15,12 +15,12 @@ Insights and recommendations are provided on following areas
 
 Brew Heavens Data sructure as seen below consists of three table orders,customers and products
 
-<img width="972" height="550" alt="image" src="https://github.com/user-attachments/assets/1290b582-70a4-46b4-a093-7ee25ae7dc79" />
+<img width="1539" height="930" alt="Screenshot 2026-11-29 114740" src="https://github.com/user-attachments/assets/20ffbe51-ff24-4437-bf78-9aa0a844f655" />
 
 ### Executive Summary
 Coffee sales performance **peaked in February 2020**, generating the highest monthly revenue, before **declining by 49.1% in March 2020**, indicating significant month-over-month volatility. Annual revenue reached its highest full-year level in 2021, **increasing by 13.6% compared with 2020**. In February 2022, monthly revenue fell to a **low of $393.63** before recovering by approximately **234.1% in March 2022.** These fluctuations highlight the importance of monitoring monthly sales trends to identify peak periods, performance declines, and opportunities for revenue growth.
 
-<img width="972" height="552" alt="image" src="https://github.com/user-attachments/assets/c76eec73-0027-4f58-b1fc-91516f228dc8" />
+<img width="972" height="555" alt="image" src="https://github.com/user-attachments/assets/17ad2251-024b-4b43-a3f9-c266797fd1af" />
 
 
 
@@ -34,7 +34,7 @@ Sales revenue remained relatively stable in 2020, declining by **0.6% compared w
 ### Product Performance
 Arabica sales revenue demonstrated consistent growth, increasing by **14.7% in 2020** and a further **20.5% in 2021**, reaching a peak of $4,045.63. Liberica experienced the strongest recovery among coffee varieties in 2021, with revenue increasing by **47.3%** year over year to $3,836.70, following a 22.9% decline in 2020. In contrast, Excelsa revenue declined by **5.3%** and Robusta by **3.2%** in 2021, indicating weaker year-over-year performance. Revenue figures for 2022 are lower across all varieties; however, because the dataset covers only part of 2022, these figures should not be interpreted as a full-year decline.
 
-<img width="1135" height="646" alt="image" src="https://github.com/user-attachments/assets/458c6654-5d19-4ea8-a29c-4710918f8800" />
+<img width="978" height="557" alt="image" src="https://github.com/user-attachments/assets/9e76f754-b522-4c2d-8cd7-211a246be8b3" />
 
 
 
@@ -42,7 +42,8 @@ Arabica sales revenue demonstrated consistent growth, increasing by **14.7% in 2
 ### Regional Sales Analysis
 Regional sales analysis indicates that the **United States contributed approximately 78.9% of total sales revenue**, making it the dominant market in the dataset. The remaining revenue was generated across other countries, highlighting an uneven geographic distribution of sales. This concentration presents an opportunity to evaluate customer demand in lower-contributing markets, identify potential growth regions, and develop targeted marketing strategies to support geographic expansion and more balanced revenue generation.
 
-<img width="808" height="458" alt="image" src="https://github.com/user-attachments/assets/ec99a50e-e13a-458d-bc21-3a1582fa6466" />
+<img width="809" height="459" alt="Screenshot 2026-11-29 114903" src="https://github.com/user-attachments/assets/fcfe69e2-bd69-4842-85ff-1755799b0e35" />
+
 
 
 
@@ -52,8 +53,8 @@ The loyalty programme analysis indicates that loyalty-card customers contributed
 
 <img width="1295" height="743" alt="image" src="https://github.com/user-attachments/assets/bb4fbff1-e0f0-4b31-9e54-b7a04125346e" />
 
-### Recommemdationns
-1. Market Diversification	The United States contributed 78.9% of total revenue ($35,638.89). Develop targeted marketing campaigns in other markets to reduce                                    dependence on a single country.
+### Recommemdations
+1. Market Diversification	The United States contributed 78.9% of total revenue ($35,638.89). Develop targeted marketing campaigns in other markets to reduce dependence on a single country.
 2. Product Strategy	Excelsa generated $12,306.44 (27.3% of revenue). Maintain product availability and test targeted promotions to sustain demand and improve sales further.
 3. Roast-Type Optimization	Light-roast coffee generated $17,354.47 (38.5% of revenue). Prioritize inventory planning and promotional campaigns for this leading roast category.
 4. Annual Sales Growth	Revenue increased from $12,117.55 in 2020 to $13,766.11 in 2021, representing 13.6% growth. Use the successful sales drivers from 2021 to develop future growth targets.
